@@ -1,0 +1,1121 @@
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T03:11:08.250786500
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T07:17:54.310718300
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T07:20:19.424829900
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T07:40:44.683046400
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T07:44:19.330352900
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science from University Of Cambridge
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern at XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T07:54:25.137273700
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T08:04:32.497670500
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T08:33:31.786603300
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T08:43:21.381480
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T09:26:21.102854300
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T09:36:47.730192500
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T09:38:42.293385600
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T09:42:41.822159
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T09:45:03.197280100
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T09:56:52.074542
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T10:04:07.052440300
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T10:13:59.567095300
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T10:36:01.922338700
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T10:43:01.809954300
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T10:50:48.127641600
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T10:54:46.227108400
+---------------------------------------------
+EXTRACTED DOCX: Java Developer CV
+Personal Information
+Name: John Doe
+Email: johndoe@example.com
+Phone: +1234567890
+LinkedIn: linkedin.com/in/johndoe
+
+Professional Summary
+Highly skilled Java developer with strong experience in building efficient, scalable, and robust applications. Expertise in object-oriented programming, software development lifecycle, and frameworks such as Spring and Hibernate. Passionate about coding and solving complex problems, seeking to contribute my skills and experience to a dynamic development team.
+Skills
+Programming Languages: Java, SQL, Python
+Frameworks & Libraries: Spring, Hibernate, JUnit, Apache Kafka
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker, Maven, Jenkins
+Software Development: Agile Methodologies, Test-Driven Development (TDD), RESTful APIs
+Operating Systems: Linux, Windows
+
+Education
+Bachelor of Science in Computer Science
+University of Cambridge, 2025
+Relevant Coursework: Object-Oriented Programming, Data Structures, Algorithms, Databases, Software Engineering
+Work Experience
+Java Developer Intern
+XYZ Technologies, Cambridge, UK
+June 2024 – Present
+• Contributed to the development of microservices-based applications using Spring Boot.
+• Collaborated with cross-functional teams to design and implement new features.
+• Wrote unit and integration tests to ensure code quality and reliability.
+• Optimized SQL queries and assisted in database design and management.
+
+Projects
+Online Shopping System
+• Designed and implemented a fully functional e-commerce application using Java and Spring Boot.
+• Integrated payment gateway API and implemented user authentication with JWT.
+• Used Hibernate ORM for database interactions and MySQL for data storage.
+
+Task Management App
+• Developed a task management application with JavaFX for the front end and MySQL for the database.
+• Implemented features such as task creation, categorization, and notifications.
+
+Certifications
+Oracle Certified Associate, Java SE 8 Programmer
+Certified Scrum Developer (CSD)
+
+Languages
+English: Native
+German: B1 (Intermediate)
+
+
+EXTRACTED DATE: 2025-04-28T19:23:48.805023100
+---------------------------------------------
